@@ -1,7 +1,6 @@
 ---
 title: "INFO248-project2ms1-Wong-Wu"
 output: html_document
-output:
   pdf_document:
     number_sections: true
 editor_options: 
